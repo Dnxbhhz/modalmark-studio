@@ -1,0 +1,335 @@
+{
+  "annotations": [
+    {
+      "endTime": "2026-06-29T01:28:41.741Z",
+      "id": "ee2d646a-4296-4b66-ac14-b0d482cf5298",
+      "labelId": "label-abnormal",
+      "startTime": "2026-06-29T01:28:41.715Z",
+      "type": "range",
+      "labelName": "异常"
+    },
+    {
+      "endTime": "2026-06-29T01:28:41.773Z",
+      "id": "7383418d-c8f0-43ef-87e8-f0fcd932f48b",
+      "labelId": "725b0e2d-f068-4968-9660-0ac8470c1e05",
+      "startTime": "2026-06-29T01:28:41.756Z",
+      "type": "range",
+      "labelName": "正常"
+    }
+  ],
+  "data": [
+    {
+      "timestamp": 1782696521686,
+      "acc": {
+        "x": 0.12,
+        "y": -0.03,
+        "z": 9.81
+      },
+      "gyro": {
+        "x": 0.001,
+        "y": -0.002,
+        "z": 0.0005
+      },
+      "temperature": 36.5,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521696,
+      "acc": {
+        "x": 0.14,
+        "y": -0.04,
+        "z": 9.8
+      },
+      "gyro": {
+        "x": 0.0014,
+        "y": -0.0018,
+        "z": 0.0006
+      },
+      "temperature": 36.5,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521706,
+      "acc": {
+        "x": 0.17,
+        "y": -0.02,
+        "z": 9.79
+      },
+      "gyro": {
+        "x": 0.0018,
+        "y": -0.0016,
+        "z": 0.0007
+      },
+      "temperature": 36.5,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521716,
+      "acc": {
+        "x": 0.2,
+        "y": 0.01,
+        "z": 9.78
+      },
+      "gyro": {
+        "x": 0.0021,
+        "y": -0.0012,
+        "z": 0.0009
+      },
+      "temperature": 36.6,
+      "__annotationIds": [
+        "ee2d646a-4296-4b66-ac14-b0d482cf5298"
+      ],
+      "__annotationLabels": [
+        "异常"
+      ],
+      "__annotationLabelIds": [
+        "label-abnormal"
+      ]
+    },
+    {
+      "timestamp": 1782696521726,
+      "acc": {
+        "x": 0.26,
+        "y": 0.04,
+        "z": 9.74
+      },
+      "gyro": {
+        "x": 0.0032,
+        "y": -0.0008,
+        "z": 0.0011
+      },
+      "temperature": 36.6,
+      "__annotationIds": [
+        "ee2d646a-4296-4b66-ac14-b0d482cf5298"
+      ],
+      "__annotationLabels": [
+        "异常"
+      ],
+      "__annotationLabelIds": [
+        "label-abnormal"
+      ]
+    },
+    {
+      "timestamp": 1782696521736,
+      "acc": {
+        "x": 0.42,
+        "y": 0.12,
+        "z": 9.65
+      },
+      "gyro": {
+        "x": 0.0065,
+        "y": 0.0012,
+        "z": 0.0024
+      },
+      "temperature": 36.6,
+      "__annotationIds": [
+        "ee2d646a-4296-4b66-ac14-b0d482cf5298"
+      ],
+      "__annotationLabels": [
+        "异常"
+      ],
+      "__annotationLabelIds": [
+        "label-abnormal"
+      ]
+    },
+    {
+      "timestamp": 1782696521746,
+      "acc": {
+        "x": 0.83,
+        "y": 0.31,
+        "z": 9.21
+      },
+      "gyro": {
+        "x": 0.012,
+        "y": 0.0045,
+        "z": 0.006
+      },
+      "temperature": 36.7,
+      "event": "impact",
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521756,
+      "acc": {
+        "x": 0.51,
+        "y": 0.16,
+        "z": 9.52
+      },
+      "gyro": {
+        "x": 0.0078,
+        "y": 0.0028,
+        "z": 0.0035
+      },
+      "temperature": 36.7,
+      "__annotationIds": [
+        "7383418d-c8f0-43ef-87e8-f0fcd932f48b"
+      ],
+      "__annotationLabels": [
+        "正常"
+      ],
+      "__annotationLabelIds": [
+        "725b0e2d-f068-4968-9660-0ac8470c1e05"
+      ]
+    },
+    {
+      "timestamp": 1782696521766,
+      "acc": {
+        "x": 0.3,
+        "y": 0.06,
+        "z": 9.72
+      },
+      "gyro": {
+        "x": 0.0041,
+        "y": 0.0008,
+        "z": 0.0016
+      },
+      "temperature": 36.7,
+      "__annotationIds": [
+        "7383418d-c8f0-43ef-87e8-f0fcd932f48b"
+      ],
+      "__annotationLabels": [
+        "正常"
+      ],
+      "__annotationLabelIds": [
+        "725b0e2d-f068-4968-9660-0ac8470c1e05"
+      ]
+    },
+    {
+      "timestamp": 1782696521776,
+      "acc": {
+        "x": 0.18,
+        "y": 0.01,
+        "z": 9.8
+      },
+      "gyro": {
+        "x": 0.002,
+        "y": -0.0006,
+        "z": 0.0008
+      },
+      "temperature": 36.7,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521786,
+      "acc": {
+        "x": 0.1,
+        "y": -0.02,
+        "z": 9.82
+      },
+      "gyro": {
+        "x": 0.0012,
+        "y": -0.0014,
+        "z": 0.0004
+      },
+      "temperature": 36.7,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521796,
+      "acc": {
+        "x": 0.06,
+        "y": -0.03,
+        "z": 9.83
+      },
+      "gyro": {
+        "x": 0.0008,
+        "y": -0.0017,
+        "z": 0.0002
+      },
+      "temperature": 36.7,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521806,
+      "acc": {
+        "x": 0.03,
+        "y": -0.03,
+        "z": 9.82
+      },
+      "gyro": {
+        "x": 0.0004,
+        "y": -0.0019,
+        "z": 0.0001
+      },
+      "temperature": 36.8,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521816,
+      "acc": {
+        "x": 0.01,
+        "y": -0.02,
+        "z": 9.81
+      },
+      "gyro": {
+        "x": 0.0002,
+        "y": -0.002,
+        "z": 0
+      },
+      "temperature": 36.8,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    },
+    {
+      "timestamp": 1782696521826,
+      "acc": {
+        "x": 0,
+        "y": -0.01,
+        "z": 9.81
+      },
+      "gyro": {
+        "x": 0.0001,
+        "y": -0.0018,
+        "z": -0.0001
+      },
+      "temperature": 36.8,
+      "__annotationIds": [],
+      "__annotationLabels": [],
+      "__annotationLabelIds": []
+    }
+  ],
+  "exportedAt": "2026-07-03T05:54:46.121Z",
+  "labels": [
+    {
+      "color": "#ff4d4f",
+      "id": "label-abnormal",
+      "name": "异常"
+    },
+    {
+      "color": "#1677ff",
+      "id": "725b0e2d-f068-4968-9660-0ac8470c1e05",
+      "name": "正常"
+    }
+  ],
+  "mapping": {
+    "valueFields": [
+      "acc.x",
+      "acc.y"
+    ],
+    "timeField": "timestamp",
+    "labelField": "__annotationLabels"
+  },
+  "source": {
+    "dataType": "json",
+    "fileName": "json-timeseries.json"
+  },
+  "type": "timeseries-annotation",
+  "version": "1.0"
+}
